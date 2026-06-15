@@ -1,0 +1,245 @@
+.Footer {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    color: #ccc;
+    margin-top: 60px;
+}
+
+/* Top Section */
+.FooterTop {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.8fr;
+    gap: 40px;
+    padding: 60px 60px 40px;
+}
+
+/* Brand */
+.FooterBrand h2 {
+    font-size: 26px;
+    color: #ff6b35;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.FooterBrand p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.SocialLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.SocialLinks a {
+    font-size: 13px;
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.SocialLinks a:hover {
+    color: #ff6b35;
+}
+
+/* Quick Links */
+.FooterLinks h3,
+.FooterContact h3,
+.FooterForm h3 {
+    font-size: 17px;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.FooterLinks h3::after,
+.FooterContact h3::after,
+.FooterForm h3::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background: linear-gradient(to right, #ff6b35, #ffb347);
+    border-radius: 5px;
+}
+
+.FooterLinks ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.FooterLinks ul li {
+    font-size: 14px;
+    color: #aaa;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 3px 0;
+}
+
+.FooterLinks ul li:hover {
+    color: #ff6b35;
+    padding-left: 5px;
+}
+
+/* Contact */
+.ContactItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.ContactItem span {
+    font-size: 18px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.ContactItem p {
+    font-size: 13px;
+    color: #aaa;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Form */
+.FormFields {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.FormFields input,
+.FormFields select,
+.FormFields textarea {
+    padding: 11px 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.07);
+    color: white;
+    font-size: 13px;
+    outline: none;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.FormFields input::placeholder,
+.FormFields textarea::placeholder {
+    color: #888;
+}
+
+.FormFields input:focus,
+.FormFields select:focus,
+.FormFields textarea:focus {
+    border-color: #ff6b35;
+    background: rgba(255,255,255,0.1);
+}
+
+.FormFields select option {
+    background: #1a1a2e;
+    color: white;
+}
+
+.FormFields textarea {
+    resize: none;
+}
+
+.FormFields button {
+    padding: 12px;
+    background: linear-gradient(to right, #ff6b35, #ffb347);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.FormFields button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 20px rgba(255, 107, 53, 0.4);
+}
+
+/* Success Message */
+.FormSuccess {
+    text-align: center;
+    padding: 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(255,107,53,0.3);
+}
+
+.FormSuccess div {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.FormSuccess p {
+    font-size: 15px;
+    color: #aaa;
+    line-height: 1.6;
+}
+
+/* Bottom Bar */
+.FooterBottom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.FooterBottom p {
+    font-size: 13px;
+    color: #666;
+}
+
+.FooterBottomLinks {
+    display: flex;
+    gap: 20px;
+}
+
+.FooterBottomLinks span {
+    font-size: 13px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.FooterBottomLinks span:hover {
+    color: #ff6b35;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .FooterTop {
+        grid-template-columns: 1fr 1fr;
+        padding: 40px 30px 30px;
+        gap: 30px;
+    }
+
+    .FooterBottom {
+        padding: 20px 30px;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .FooterTop {
+        grid-template-columns: 1fr;
+    }
+}
